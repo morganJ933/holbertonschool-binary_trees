@@ -8,3 +8,4 @@
 5. Is root Created a function that checks whether a binary tree node has no parent.
 6. Pre-order traversal Created a function that visits each node before traversing its left and right subtrees.
 7. In-order traversal Created a function that visits each node between its left and right subtrees.
+8. Post-order traversal Created a function that visits each node after its left and right subtrees.
