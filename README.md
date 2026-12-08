@@ -17,3 +17,4 @@
 14. Balance factor Created a function that computes the difference between the heights of the left and right subtrees.
 15. Is full Created a function that checks whether every node in a binary tree has zero or two children.
 16. Is perfect Created a function that checks whether every internal node has two children and all leaves are at the same depth.
+17. Sibling Created a function that finds the sibling of a node in a binary tree.
