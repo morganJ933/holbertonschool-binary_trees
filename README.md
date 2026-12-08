@@ -3,3 +3,4 @@
 0. New node Created a function that allocates and initializes a binary tree node.
 1. Insert left Created a function that inserts a left child and reattaches the existing left subtree.
 2. Insert right Created a function that inserts a right child and reattaches the existing right subtree.
+3. Delete Created a function that frees every node in a binary tree.
