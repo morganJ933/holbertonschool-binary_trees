@@ -13,3 +13,4 @@
 10. Depth Created a function that counts the edges from a node to the root.
 11. Size Created a function that counts the total number of nodes in a binary tree.
 12. Leaves Created a function that counts the leaves in a binary tree.
+13. Nodes Created a function that counts the nodes with at least one child in a binary tree.
