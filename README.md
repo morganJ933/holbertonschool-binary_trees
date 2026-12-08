@@ -6,3 +6,4 @@
 3. Delete Created a function that frees every node in a binary tree.
 4. Is leaf Created a function that checks whether a binary tree node has no children.
 5. Is root Created a function that checks whether a binary tree node has no parent.
+6. Pre-order traversal Created a function that visits each node before traversing its left and right subtrees.
