@@ -5,3 +5,4 @@
 2. Insert right Created a function that inserts a right child and reattaches the existing right subtree.
 3. Delete Created a function that frees every node in a binary tree.
 4. Is leaf Created a function that checks whether a binary tree node has no children.
+5. Is root Created a function that checks whether a binary tree node has no parent.
