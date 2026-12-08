@@ -11,3 +11,4 @@
 8. Post-order traversal Created a function that visits each node after its left and right subtrees.
 9. Height Created a function that measures the longest path from a node to a leaf in edges.
 10. Depth Created a function that counts the edges from a node to the root.
+11. Size Created a function that counts the total number of nodes in a binary tree.
