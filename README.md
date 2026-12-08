@@ -4,3 +4,4 @@
 1. Insert left Created a function that inserts a left child and reattaches the existing left subtree.
 2. Insert right Created a function that inserts a right child and reattaches the existing right subtree.
 3. Delete Created a function that frees every node in a binary tree.
+4. Is leaf Created a function that checks whether a binary tree node has no children.
